@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SecureVault privacy policy</title>
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<main>
+<h1>SecureVault privacy policy</h1>
+<p class="lead">Last updated 29 December 2026</p>
+
+<div class="card">
+<h2>In short</h2>
+<p>What you save in SecureVault is encrypted on your phone. The developer never receives it and can't read it. It leaves your phone only in encrypted backups that you make or turn on yourself.</p>
+</div>
+
+<h2>What is stored on your phone</h2>
+<ul>
+<li><strong>Your vault:</strong> the logins, cards, notes, lists and drafts you save. They are encrypted with AES-256, with a key protected by your master password. The master password itself is never stored.</li>
+<li><strong>Your settings,</strong> such as the theme and when the vault locks. If cloud backup is on, this also includes the email address of the connected Google account and when the last backup was made. These are kept in the app's private storage and are not encrypted by SecureVault.</li>
+</ul>
+<p>Fingerprint and face unlock are handled by Android. SecureVault never sees your fingerprint or face.</p>
+
+<h2>Google Drive backup</h2>
+<p>Cloud backup is off until you turn it on. When you do, Google asks you to allow access, and SecureVault uses that access only to:</p>
+<ul>
+<li>create a folder called “SecureVault” and one backup file in your own Google Drive,</li>
+<li>update that file when your vault changes, and read it when you restore,</li>
+<li>read your account's email address, to show in the app which account is connected.</li>
+</ul>
+<p>The permission is limited to files SecureVault makes itself (Google calls it <code>drive.file</code>). It can't see your other files.</p>
+<p>The backup is encrypted on your phone before it is sent, with a key made from a backup password you choose. Google stores the file but can't read the entries inside. Google can see the file's name, its size and when it changed, as with any file in your Drive.</p>
+<p>Information received from Google is used only for this backup. It is not sold, not used for advertising, and not passed to anyone else. SecureVault's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>Camera</h2>
+<p>The camera is used only while the card scanner is open. The card number, expiry date and name are read on the phone, and no photo is saved or sent. You can type cards by hand and never allow the camera.</p>
+
+<h2>Internet</h2>
+<p>SecureVault itself uses the internet only for Google Drive backup. It has no ads, no analytics and no tracking, and no server of its own. Signing in to Google goes through Google Play services on your phone, which is covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>. If you open a saved web address, it opens in your browser.</p>
+
+<h2>Files you save yourself</h2>
+<p>You can export an encrypted backup file and save a recovery file. They go where you choose to put them. The recovery file can be used to get into your vault, so keep it private.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+<li><strong>On the phone:</strong> “Erase vault” in Settings deletes your vault. Uninstalling the app deletes the vault and the settings.</li>
+<li><strong>In Google Drive:</strong> turning off cloud backup or erasing the vault leaves the backup file in your Drive. Delete the “SecureVault” folder there to remove it.</li>
+<li><strong>Google's permission:</strong> you can take it back at any time in your <a href="https://myaccount.google.com/connections">Google Account's connections</a>.</li>
+</ul>
+<p>The developer holds no copy of your data, so there is nothing to ask the developer to delete.</p>
+
+<h2>Changes</h2>
+<p>If the app starts handling data differently, this page will be updated and the date at the top will change.</p>
+
+<h2>Contact</h2>
+<p>Questions about privacy: <a href="https://github.com/punith221/punith221.github.io/issues">open an issue on GitHub</a>. Issues are public, so please don't include anything private.</p>
+</main>
+<footer><a href="../">SecureVault home</a></footer>
+</body>
+</html>
